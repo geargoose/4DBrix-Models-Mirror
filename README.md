@@ -23,6 +23,12 @@ The collected files are divided into three tiers according to the confidence in 
 Notice: tiers are assigned based on opinion, not fact, since it's a community driven project; remember that the files cannot be actually checked and even claimed tier 1 files may differ from the original.
 
 
+### Contribution
+
+If you have files you want to contribute, create a pull request or open an issue. Please try to preserve the original file names if possible, or add a 4DBrix part number (e.g. `2-04-023`).
+
+
+
 Tier 1 - Files believed to originate directly from 4DBrix and remain unmodified.
 
 
