@@ -20,6 +20,8 @@ The purpose of this repository is to catalogue and preserve 4DBrix model files o
 
 The collected files are divided into three tiers according to the confidence in their authenticity and integrity.
 
+Notice: tiers are assigned based on opinion, not fact, since it's a community driven project; remember that the files cannot be actually checked and even claimed tier 1 files may differ from the original.
+
 
 Tier 1 - Files believed to originate directly from 4DBrix and remain unmodified.
 
